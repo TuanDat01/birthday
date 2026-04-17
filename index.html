@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Emmiuu</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="hero-screen" class="screen active" aria-live="polite">
+        <div class="hero-header">
+          <p class="chip">For Emmiuu</p>
+          <h1>Happy Birthday Emmiuu</h1>
+          <p class="sub-title">Mèo con đang bắn tim để tạo thông điệp yêu thương...</p>
+        </div>
+
+        <div class="scene-wrap">
+          <canvas
+            id="heart-canvas"
+            width="420"
+            height="420"
+            aria-label="Hiệu ứng tim bay"
+          ></canvas>
+          <div class="cats-row" aria-hidden="true">
+            <div class="cat cat-left">🐱</div>
+            <div class="cat cat-right">🐱</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gift-screen" class="screen" aria-hidden="true">
+        <h2>Chúc mừng sinh nhật nèee 🎉</h2>
+        <p class="hint">Nhấn vào hộp quà để mở bất ngờ nhé!</p>
+        <button id="gift-button" class="gift-button" aria-label="Mở hộp quà">
+          <span class="gift-lid"></span>
+          <span class="gift-box"></span>
+          <span class="gift-ribbon-v"></span>
+          <span class="gift-ribbon-h"></span>
+        </button>
+      </section>
+
+      <section id="card-screen" class="screen" aria-hidden="true">
+        <article class="birthday-card">
+          <h2>Gửi Emmiuu 💖</h2>
+          <p>
+            Chúc em một tuổi mới thật nhiều niềm vui, luôn xinh đẹp, dịu dàng và gặp thật
+            nhiều may mắn trên mọi hành trình.
+          </p>
+          <p>
+            Mong rằng mỗi ngày của em đều có tiếng cười, có những điều nhỏ xinh khiến em
+            hạnh phúc, và luôn có thật nhiều yêu thương bên cạnh em.
+          </p>
+          <p class="signature">Happy Birthday, công chúa của ngày hôm nay ✨</p>
+        </article>
+        <button id="to-gallery" class="primary-button">Xem album kỷ niệm</button>
+      </section>
+
+      <section id="gallery-screen" class="screen" aria-hidden="true">
+        <header class="gallery-header">
+          <h2>Album của tụi mình 🫶</h2>
+          <p>Kéo xuống để chọn ảnh hoặc xem carousel xoay 3D tự động.</p>
+        </header>
+
+        <div class="upload-box">
+          <label for="image-upload">Tải ảnh của bạn lên (nhiều ảnh)</label>
+          <input id="image-upload" type="file" accept="image/*" multiple />
+          <small>Tip: Chọn từ 5-10 ảnh để vòng xoay đẹp hơn.</small>
+        </div>
+
+        <div class="carousel-stage">
+          <div id="carousel-3d" class="carousel-3d"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
